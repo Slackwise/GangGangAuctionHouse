@@ -1,0 +1,9 @@
+## Interface: 120000
+## Title: Gang Gang Auction House
+## Notes: Replaces the Auction House opening sound with "Gang Gang"... and nothing else, lol...
+## Author: Slackwise — Moon Guard
+## Version: 1.0.0
+## X-Website: https://github.com/Slackwise/SlackHacks
+## X-Feedback: https://github.com/Slackwise
+
+main.lua
